@@ -1,0 +1,20 @@
+{
+  "id": ".",
+  "name": "باقون بالدعاء — محمد وهنا ورباب ودعاء",
+  "short_name": "باقون بالدعاء",
+  "description": "دعاء وذكر ومصحف كامل، وفاءً لمحمد وهنا ورباب ودعاء.",
+  "lang": "ar",
+  "dir": "rtl",
+  "start_url": ".",
+  "scope": ".",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#f8f9f5",
+  "theme_color": "#153f35",
+  "categories": ["lifestyle", "books"],
+  "icons": [
+    {"src":"./public/icons/icon-192.png","sizes":"192x192","type":"image/png","purpose":"any"},
+    {"src":"./public/icons/icon-512.png","sizes":"512x512","type":"image/png","purpose":"any"},
+    {"src":"./public/icons/maskable-512.png","sizes":"512x512","type":"image/png","purpose":"maskable"}
+  ]
+}

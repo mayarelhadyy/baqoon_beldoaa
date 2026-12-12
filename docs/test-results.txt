@@ -1,0 +1,24 @@
+✔ New hadith excerpts match the saved source words and reference, with no pronoun adaptation (2.348079ms)
+✔ Quran in adhkar and the optional closing card is copied from unchanged Uthmani verses (0.62091ms)
+✔ Morning, evening and prayer counts keep their distinct evidence and variants (1.128962ms)
+✔ Counter completion, restart and invalid saved states (0.823571ms)
+✔ Arabic and Persian page digits; reject fractions, junk and out-of-range pages (0.342197ms)
+✔ Gender selection never guesses a family role (0.126377ms)
+✔ Calendar keeps local wall-clock time, adds recurrence and a real DISPLAY alarm (1.209703ms)
+✔ Calendar advances past times and finds chosen days; rejects an empty weekly schedule (0.706517ms)
+✔ ICS folds Arabic by UTF-8 bytes and escapes property injection (1.73416ms)
+✔ Fresh service-worker install actually stores the shell, local fonts and seven Quran pages (17.850579ms)
+✔ Previously read pages remain available offline; activation preserves Quran cache (7.769863ms)
+✔ Free count passes 33, survives serialization, and undo is independent per person (0.886393ms)
+✔ Finite custom target finishes before wrap; undo restores completion after an accidental new round (0.253966ms)
+✔ Every prescribed repetition is required; skipping a card never completes the session (0.822559ms)
+✔ All three real adhkar groups finish exactly once and remain complete after a reload (3.199556ms)
+✔ Completion suggestions rotate without an immediate repeat; acknowledgement is explicit and idempotent (0.862328ms)
+ℹ tests 16
+ℹ suites 0
+ℹ pass 16
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 139.407223

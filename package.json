@@ -1,0 +1,12 @@
+{
+  "name": "baqoon-beldoaa",
+  "version": "1.1.1",
+  "private": true,
+  "type": "module",
+  "description": "باقون بالدعاء — تطبيق عربي للأذكار والدعاء والمصحف الشريف",
+  "scripts": {
+    "dev": "node scripts/serve.mjs",
+    "test": "node --test tests/*.test.mjs",
+    "verify": "node scripts/verify.mjs"
+  }
+}

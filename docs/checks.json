@@ -1,0 +1,28 @@
+{
+  "status": "passed",
+  "version": "1.1.1",
+  "people": 4,
+  "dhikr": 12,
+  "dailyAdhkarCards": [
+    {
+      "group": "morning",
+      "cards": 14
+    },
+    {
+      "group": "evening",
+      "cards": 14
+    },
+    {
+      "group": "prayer",
+      "cards": 13
+    }
+  ],
+  "closingDuas": 3,
+  "themes": 2,
+  "surahs": 114,
+  "juzs": 30,
+  "versesInMetadata": 6236,
+  "originalPages": 604,
+  "mushafMiB": 49.4,
+  "runtimeJavaScriptBytes": 49639
+}
